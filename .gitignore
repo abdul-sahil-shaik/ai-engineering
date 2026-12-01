@@ -1,0 +1,11 @@
+# folder Python makes automatically; the / means "a folder"
+__pycache__/
+
+# * is a wildcard: ANY file ending in .pyc
+*.pyc
+
+# secrets file (API keys). NEVER commit this
+.env
+
+# your personal editor settings, not useful to others
+.vscode/
