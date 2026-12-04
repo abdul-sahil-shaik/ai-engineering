@@ -13,3 +13,15 @@ Hands-on log of my AI Engineering Journey, from _Python Basics_ to _LLM apps_.
 ## Structure
 
 - The `phase-0` folder contains **hello.py** file which has multiple print statements.
+
+## Project Structure
+
+```
+ai-engineering/                          # root folder
+├── notes/                               # folder containing concepts learnt in this journey
+│   └── git-cheatsheet.md                # git commands cheatsheet
+├── phase-0/                             # folder with git, python, and terminal basics
+│   └── hello.py                         # my first script of Python
+├── .gitignore                           # list of rules for files which shouldn't be pushed
+└── README.md                            # Front door of project
+```
