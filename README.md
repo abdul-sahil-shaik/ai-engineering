@@ -25,3 +25,9 @@ ai-engineering/                          # root folder
 ├── .gitignore                           # list of rules for files which shouldn't be pushed
 └── README.md                            # Front door of project
 ```
+
+## 🔗 Links
+
+- [git cheatsheet](notes/git-cheatsheet.md)
+- [first python script](phase-0/hello.py)
+- [github profile](https://github.com/abdul-sahil-shaik)
